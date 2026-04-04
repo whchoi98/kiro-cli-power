@@ -2315,7 +2315,11 @@ cat > "${AGENTS_DIR}/powers.json" << AGENT_EOF
     "todo",
     "delegate",
     "grep",
-    "glob"
+    "glob",
+    "code",
+    "session",
+    "web_fetch",
+    "web_search"
   ],
   "resources": [
     "${SKILL_RESOURCE}"
