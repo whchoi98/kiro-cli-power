@@ -51,14 +51,19 @@ The script installs all skills to `~/.kiro/skills/` and creates the agent config
 ## Usage
 
 ```bash
-# Switch to powers agent
+# Option 1: Switch during chat
 /agent powers
 
+# Option 2: Start with powers agent
+kiro-cli chat --agent powers
+
+# Option 3: Set as default agent (always use powers)
+kiro-cli settings chat.defaultAgent powers
+```
+
+```bash
 # Check loaded skills
 /context show
-
-# Set as default agent (optional)
-kiro-cli settings chat.defaultAgent powers
 ```
 
 Mention relevant keywords in conversation and the corresponding skill loads automatically. For example, saying "Stripe payment" activates the `stripe` skill.
@@ -232,14 +237,19 @@ bash install-skills.sh
 ## 사용법
 
 ```bash
-# powers 에이전트로 전환
+# 방법 1: 대화 중 전환
 /agent powers
 
+# 방법 2: 시작할 때 powers 에이전트로 진입
+kiro-cli chat --agent powers
+
+# 방법 3: 기본 에이전트로 설정 (항상 powers 사용)
+kiro-cli settings chat.defaultAgent powers
+```
+
+```bash
 # 로드된 스킬 확인
 /context show
-
-# 기본 에이전트로 설정 (선택)
-kiro-cli settings chat.defaultAgent powers
 ```
 
 대화 중 관련 키워드를 언급하면 해당 스킬이 자동으로 로드됩니다. 예를 들어 "Stripe 결제"라고 말하면 `stripe` 스킬이 활성화됩니다.
