@@ -42,11 +42,17 @@ Skills are sourced from two repositories:
 git clone https://github.com/whchoi98/kiro-cli-power.git
 cd kiro-cli-power
 
-# Run the installer
+# Global install (default) — available in all projects
 bash install-skills.sh
+
+# Project-local install — available only in current project
+bash install-skills.sh --local
 ```
 
-The script installs all skills to `~/.kiro/skills/` and creates the agent config at `~/.kiro/agents/powers.json`.
+- **Global** installs to `~/.kiro/skills/` and creates `~/.kiro/agents/powers.json`.
+- **Local** installs to `.kiro/skills/` and creates `.kiro/agents/powers.json` in the current directory.
+
+> ⚠️ If both global and local `powers` agents exist, Kiro uses the local version and shows a conflict warning. Use one or the other to avoid this.
 
 ## Usage
 
@@ -74,7 +80,7 @@ Mention relevant keywords in conversation and the corresponding skill loads auto
 kiro-cli-power/
 ├── README.md              # Documentation (bilingual)
 ├── CHANGELOG.md           # Version history
-├── install-skills.sh      # Global installer (macOS/Linux)
+├── install-skills.sh      # Installer: global (default) or project-local (--local)
 └── .kiro/
     ├── agents/
     │   └── powers.json    # Agent config with skill:// resources
@@ -228,11 +234,17 @@ Kiro CLI Power Skills는 [Kiro CLI](https://kiro.dev/cli/)를 위한 36개 전�
 git clone https://github.com/whchoi98/kiro-cli-power.git
 cd kiro-cli-power
 
-# 설치 스크립트 실행
+# 글로벌 설치 (기본) — 모든 프로젝트에서 사용 가능
 bash install-skills.sh
+
+# 프로젝트 로컬 설치 — 현재 프로젝트에서만 사용 가능
+bash install-skills.sh --local
 ```
 
-스크립트는 모든 스킬을 `~/.kiro/skills/`에 설치하고, 에이전트 설정을 `~/.kiro/agents/powers.json`에 생성합니다.
+- **글로벌** — `~/.kiro/skills/`에 스킬을 설치하고 `~/.kiro/agents/powers.json`을 생성합니다.
+- **로컬** — 현재 디렉토리의 `.kiro/skills/`에 스킬을 설치하고 `.kiro/agents/powers.json`을 생성합니다.
+
+> ⚠️ 글로벌과 로컬에 동일한 이름의 `powers` 에이전트가 있으면 Kiro가 로컬 버전을 사용하며 충돌 경고가 표시됩니다. 이를 피하려면 한쪽만 사용하세요.
 
 ## 사용법
 
@@ -260,7 +272,7 @@ kiro-cli settings chat.defaultAgent powers
 kiro-cli-power/
 ├── README.md              # 문서 (이중 언어)
 ├── CHANGELOG.md           # 버전 이력
-├── install-skills.sh      # 글로벌 설치 스크립트 (macOS/Linux)
+├── install-skills.sh      # 설치 스크립트: 글로벌(기본) 또는 프로젝트 로컬(--local)
 └── .kiro/
     ├── agents/
     │   └── powers.json    # skill:// 리소스를 포함한 에이전트 설정
