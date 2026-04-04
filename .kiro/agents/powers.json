@@ -1,6 +1,20 @@
 {
   "name": "powers",
   "description": "Agent with all kirodotdev/powers skills loaded on-demand",
+  "tools": [
+    "read",
+    "write",
+    "shell",
+    "aws",
+    "report",
+    "introspect",
+    "knowledge",
+    "thinking",
+    "todo",
+    "delegate",
+    "grep",
+    "glob"
+  ],
   "resources": [
     "skill://.kiro/skills/**/SKILL.md"
   ]
