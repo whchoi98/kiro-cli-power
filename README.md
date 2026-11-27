@@ -4,7 +4,7 @@
 [![Version](https://img.shields.io/badge/version-1.0-green.svg)](CHANGELOG.md)
 [![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Linux-lightgrey.svg)]()
 
-36 on-demand skills for Kiro CLI — curated from Powers and MCP Tool Forge.
+37 on-demand skills for Kiro CLI — curated from Powers and MCP Tool Forge.
 
 [![English](https://img.shields.io/badge/lang-English-blue.svg)](#english) [![한국어](https://img.shields.io/badge/lang-한국어-red.svg)](#한국어)
 
@@ -19,13 +19,13 @@
 Kiro CLI Power Skills packages 27 specialized AI agent skills into a single installer for [Kiro CLI](https://kiro.dev/cli/). Each skill loads on-demand via `skill://` URI — only metadata is kept in memory until relevant keywords appear in conversation, keeping context usage minimal.
 
 Skills are sourced from two repositories:
-- [kirodotdev/powers](https://github.com/kirodotdev/powers) — official Kiro Powers (25 skills)
+- [kirodotdev/powers](https://github.com/kirodotdev/powers) — official Kiro Powers (26 skills)
 - [whchoi98/mcp-tool-forge](https://github.com/whchoi98/mcp-tool-forge) — AWS MCP server-based skills (11 skills)
 
 ## Features
 
 - **On-demand loading** — YAML frontmatter enables keyword-triggered activation, not always-on context
-- **36 skills** — AWS services, external services (Stripe, Datadog, Figma, etc.), and dev workflows
+- **37 skills** — AWS services, external services (Stripe, Datadog, Figma, etc.), and dev workflows
 - **One-command install** — single shell script, no external dependencies
 - **Cross-platform** — macOS and Linux support
 - **Customizable** — global install with per-project override capability
@@ -87,13 +87,13 @@ kiro-cli-power/
     └── skills/
         ├── aws-agentcore/ # Bedrock AgentCore
         ├── stripe/        # Stripe payments
-        ├── ...            # (27 skill directories)
+        ├── ...            # (37 skill directories)
         └── terraform/     # Terraform IaC
 ```
 
 ## Skills List
 
-### AWS Services (16)
+### AWS Services (17)
 
 | Skill | Description | Source |
 |---|---|---|
@@ -102,6 +102,7 @@ kiro-cli-power/
 | `aws-cloudwatch` | CloudWatch logs, metrics, alarms, CloudTrail | MCP Tool Forge |
 | `aws-cost` | Cost analysis, forecasting, pricing lookup | MCP Tool Forge |
 | `aws-data` | DynamoDB, Aurora, Redshift, ElastiCache, Neptune | MCP Tool Forge |
+| `aws-devops-agent` | DevOps Agent operational intelligence (incidents, cost, architecture) | Powers |
 | `aws-healthomics` | HealthOmics bioinformatics workflows | Powers |
 | `aws-iac` | CDK + CloudFormation IaC | Powers |
 | `aws-iam` | IAM users, roles, policy management | MCP Tool Forge |
@@ -196,7 +197,7 @@ Each skill follows its original license. For Powers-based skills, refer to the [
 
 ## Acknowledgements
 
-- [kirodotdev/powers](https://github.com/kirodotdev/powers) — Kiro Powers official repository (25 skills)
+- [kirodotdev/powers](https://github.com/kirodotdev/powers) — Kiro Powers official repository (26 skills)
 - [whchoi98/mcp-tool-forge](https://github.com/whchoi98/mcp-tool-forge) — AWS MCP server-based skills (11 skills)
 - [Kiro](https://kiro.dev/) — AI-powered development environment
 
@@ -208,16 +209,16 @@ Each skill follows its original license. For Powers-based skills, refer to the [
 
 ## 개요
 
-Kiro CLI Power Skills는 [Kiro CLI](https://kiro.dev/cli/)를 위한 36개 전문 AI 에이전트 스킬을 하나의 설치 스크립트로 제공합니다. 각 스킬은 `skill://` URI를 통해 온디맨드로 로드됩니다. 대화에서 관련 키워드가 나타날 때까지 메타데이터만 메모리에 유지하여 컨텍스트 사용을 최소화합니다.
+Kiro CLI Power Skills는 [Kiro CLI](https://kiro.dev/cli/)를 위한 37개 전문 AI 에이전트 스킬을 하나의 설치 스크립트로 제공합니다. 각 스킬은 `skill://` URI를 통해 온디맨드로 로드됩니다. 대화에서 관련 키워드가 나타날 때까지 메타데이터만 메모리에 유지하여 컨텍스트 사용을 최소화합니다.
 
 스킬은 두 리포지토리에서 수집했습니다:
-- [kirodotdev/powers](https://github.com/kirodotdev/powers) — Kiro Powers 공식 리포지토리 (25개 스킬)
+- [kirodotdev/powers](https://github.com/kirodotdev/powers) — Kiro Powers 공식 리포지토리 (26개 스킬)
 - [whchoi98/mcp-tool-forge](https://github.com/whchoi98/mcp-tool-forge) — AWS MCP 서버 기반 스킬 (11개 스킬)
 
 ## 주요 기능
 
 - **온디맨드 로딩** — YAML frontmatter로 키워드 기반 활성화, 항상 로드되지 않음
-- **36개 스킬** — AWS 서비스, 외부 서비스(Stripe, Datadog, Figma 등), 개발 워크플로우
+- **37개 스킬** — AWS 서비스, 외부 서비스(Stripe, Datadog, Figma 등), 개발 워크플로우
 - **원커맨드 설치** — 단일 셸 스크립트, 외부 의존성 없음
 - **크로스 플랫폼** — macOS와 Linux 지원
 - **커스터마이즈 가능** — 글로벌 설치 + 프로젝트별 오버라이드
@@ -279,13 +280,13 @@ kiro-cli-power/
     └── skills/
         ├── aws-agentcore/ # Bedrock AgentCore
         ├── stripe/        # Stripe 결제
-        ├── ...            # (36개 스킬 디렉토리)
+        ├── ...            # (37개 스킬 디렉토리)
         └── terraform/     # Terraform IaC
 ```
 
 ## Skills 목록
 
-### AWS 서비스 (16개)
+### AWS 서비스 (17개)
 
 | Skill | 설명 | 출처 |
 |---|---|---|
@@ -294,6 +295,7 @@ kiro-cli-power/
 | `aws-cloudwatch` | CloudWatch 로그, 메트릭, 알람, CloudTrail | MCP Tool Forge |
 | `aws-cost` | 비용 분석, 예측, 요금 조회 | MCP Tool Forge |
 | `aws-data` | DynamoDB, Aurora, Redshift, ElastiCache, Neptune | MCP Tool Forge |
+| `aws-devops-agent` | DevOps Agent 운영 인텔리전스 (인시던트, 비용, 아키텍처) | Powers |
 | `aws-healthomics` | HealthOmics 생물정보학 워크플로우 | Powers |
 | `aws-iac` | CDK + CloudFormation IaC | Powers |
 | `aws-iam` | IAM 사용자, 역할, 정책 관리 | MCP Tool Forge |
@@ -388,6 +390,6 @@ kiro-cli-power/
 
 ## 감사의 말
 
-- [kirodotdev/powers](https://github.com/kirodotdev/powers) — Kiro Powers 공식 리포지토리 (25개 스킬)
+- [kirodotdev/powers](https://github.com/kirodotdev/powers) — Kiro Powers 공식 리포지토리 (26개 스킬)
 - [whchoi98/mcp-tool-forge](https://github.com/whchoi98/mcp-tool-forge) — AWS MCP 서버 기반 스킬 (11개 스킬)
 - [Kiro](https://kiro.dev/) — AI 기반 개발 환경
